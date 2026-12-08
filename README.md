@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.svg">
-  <img src="assets/banner-claro.svg" alt="Matheus Souto Leal, analista de processos e automação com IA" width="100%">
+  <img src="assets/banner-claro.svg" alt="Matheus Souto, analista de processos e automação com IA" width="100%">
 </picture>
 
 <p>
