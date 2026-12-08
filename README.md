@@ -1,20 +1,17 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.svg">
+  <img src="assets/banner-claro.svg" alt="Matheus Souto Leal, analista de processos e automação com IA" width="100%">
+</picture>
 
-# Matheus Souto Leal
-
-**Analista de processos e automação com IA**<br>
-Desenho automações a partir da operação real e capacito times para usar IA com governança.
-
-📍 Uberlândia, MG · Presencial, híbrido ou remoto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-matheussouto-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/matheussouto)
-[![Email](https://img.shields.io/badge/Email-msoutole%40hotmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msoutole@hotmail.com)
-
-</div>
+<p>
+  <a href="https://linkedin.com/in/matheussouto"><img src="https://img.shields.io/badge/LinkedIn-matheussouto-1C1B19?style=for-the-badge&logo=linkedin&logoColor=F59E0B" alt="LinkedIn"></a>
+  <a href="mailto:msoutole@hotmail.com"><img src="https://img.shields.io/badge/Email-msoutole%40hotmail.com-1C1B19?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Uberl%C3%A2ndia%2C%20MG-presencial%2C%20h%C3%ADbrido%20ou%20remoto-F59E0B?style=for-the-badge&labelColor=1C1B19" alt="Uberlândia, MG · presencial, híbrido ou remoto">
+</p>
 
 ---
 
-## 👤 Sobre
+## Sobre
 
 Ajudo empresas a transformar trabalho manual em automação que as pessoas de fato adotam. Entendo como a operação funciona, escolho a solução certa para ela — fluxo, robô ou agente de IA — e preparo os times para usar com governança.
 
@@ -22,9 +19,10 @@ São mais de 5 anos em automação, entre consultoria de TI, contact center e te
 
 Sou licenciado em Computação pelo IFTM. A licenciatura me deu a visão de tecnologia como ferramenta de capacitação e letramento digital, e é a base do meu trabalho com treinamento e documentação. Em paralelo, desenvolvo a **Soulabs**, minha plataforma de produtos SaaS para pequenos negócios.
 
-## 🧭 Como eu trabalho
+## Como eu trabalho
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, system-ui, sans-serif','primaryColor':'#FEF3C7','primaryBorderColor':'#F59E0B','primaryTextColor':'#1C1B19','secondaryColor':'#F3F2EF','tertiaryColor':'#FAFAF9','lineColor':'#8A867E','clusterBkg':'#FAFAF9','clusterBorder':'#DCD9D3'}}}%%
 graph LR
     A[Operação real] --> B[Processo mapeado<br/>e documentado]
     B --> C{Solução certa}
@@ -36,7 +34,7 @@ graph LR
     F --> G
 ```
 
-## 🧩 O que eu entrego
+## O que eu entrego
 
 | Área | Na prática |
 |---|---|
@@ -49,7 +47,7 @@ graph LR
 
 ---
 
-## 🚀 Soulabs — produto próprio
+## Soulabs — produto próprio
 
 > Plataforma SaaS de gestão para pequenos negócios de serviço, ligada a uma conta única da pessoa. Desenvolvimento em andamento, com piloto planejado. Código privado; demonstração sob pedido.
 
@@ -64,6 +62,7 @@ A ideia: o salão e o bar do mesmo bairro usam o mesmo ecossistema, e o cliente 
 | **Sou Farol** | Times de TI | Gestão de entregas (em construção) |
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, system-ui, sans-serif','primaryColor':'#FEF3C7','primaryBorderColor':'#F59E0B','primaryTextColor':'#1C1B19','secondaryColor':'#F3F2EF','tertiaryColor':'#FAFAF9','lineColor':'#8A867E','clusterBkg':'#FAFAF9','clusterBorder':'#DCD9D3'}}}%%
 graph LR
     subgraph Apps["Apps Next.js"]
         conta[Sou]
@@ -92,9 +91,10 @@ graph LR
 
 ---
 
-## 💼 Trajetória
+## Trajetória
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, system-ui, sans-serif','cScale0':'#F59E0B','cScaleLabel0':'#1A1D23','cScale1':'#FEF3C7','cScaleLabel1':'#1C1B19','cScale2':'#F3F2EF','cScaleLabel2':'#1C1B19','cScale3':'#FEF3C7','cScaleLabel3':'#1C1B19','cScale4':'#F59E0B','cScaleLabel4':'#1A1D23','lineColor':'#8A867E'}}}%%
 timeline
     2011–2013 : Callink · Jovem Aprendiz no suporte técnico e auditoria de vendas
     2013–2019 : Algar Tech e Algar Telecom · Suporte ao provedor de internet, atendimento premium, backoffice e ouvidoria
@@ -152,7 +152,7 @@ Nove anos em suporte técnico e operação de telecom e contact center, de Jovem
 
 ---
 
-## 🛠️ Ferramentas e tecnologias
+## Ferramentas e tecnologias
 
 | Área | Ferramentas | Uso |
 |---|---|---|
@@ -166,7 +166,7 @@ Nove anos em suporte técnico e operação de telecom e contact center, de Jovem
 | Processos | BPMN · Bizagi · draw.io · Jira · Pipefy · Bitrix24 | Profissional |
 | Plataformas | Microsoft 365 · SharePoint · Teams · ServiceNow · HP ALM · SAP | Profissional |
 
-## 🎓 Formação
+## Formação
 
 **Licenciatura em Computação** — Instituto Federal do Triângulo Mineiro (IFTM), Campus Uberlândia Centro · 2016 – 2023
 
@@ -175,13 +175,13 @@ Nove anos em suporte técnico e operação de telecom e contact center, de Jovem
 
 **Idiomas:** Português (nativo) · Espanhol (conversação) · Inglês (leitura e escrita técnicas)
 
-## 🤝 Vamos conversar?
+## Vamos conversar?
 
 Estou buscando oportunidades como **analista de processos, analista de automação, desenvolvedor de RPA ou analista de IA**, em Uberlândia ou remoto, CLT ou PJ. Também atuo com **capacitação e instrução em tecnologia**.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/matheussouto)
-[![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msoutole@hotmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-1C1B19?style=for-the-badge&logo=linkedin&logoColor=F59E0B)](https://linkedin.com/in/matheussouto)
+[![Email](https://img.shields.io/badge/Email-Contato-1C1B19?style=for-the-badge&logo=gmail&logoColor=F59E0B)](mailto:msoutole@hotmail.com)
 
 </div>

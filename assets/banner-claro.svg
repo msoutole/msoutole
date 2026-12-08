@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Matheus Souto Leal, analista de processos e automação com IA">
+  <rect width="1200" height="300" rx="16" fill="#F3F2EF"/>
+  <rect x="64" y="84" width="132" height="132" rx="30" fill="#F59E0B"/>
+  <text x="130" y="168" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1" fill="#1A1D23">ms</text>
+  <text x="236" y="132" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-0.5" fill="#1C1B19">Matheus Souto Leal</text>
+  <text x="236" y="180" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#3B3934">Analista de processos e automação com IA</text>
+  <text x="236" y="218" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="19" fill="#65625C">Desenho automações a partir da operação real e capacito times para usar IA com governança.</text>
+  <line x1="64" y1="262" x2="1136" y2="262" stroke="#E6E4DF" stroke-width="1"/>
+  <circle cx="1128" cy="52" r="8" fill="#F59E0B"/>
+  <text x="1108" y="58" text-anchor="end" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#65625C">Uberlândia, MG</text>
+</svg>
