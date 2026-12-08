@@ -100,7 +100,7 @@ timeline
     2013–2019 : Algar Tech e Algar Telecom · Suporte ao provedor de internet, atendimento premium, backoffice e ouvidoria
     2019–2020 : NetSupport · Gestão de demandas de microinformática
               : Positivo S+ · Suporte na operação da Algar TI
-    2020–2025 : NTT DATA · Programador Júnior → Analista Programador em automação
+    2020–2025 : NTT DATA · Programador Júnior → Analista Programador (pleno) em automação
     2026 : i9 Process / CALLINK · Processos e automação em contact center
          : Algar Telecom · IA LAB, CoE de Automações e IA
          : Soulabs · produto próprio
@@ -133,10 +133,10 @@ Analista de processos em contact center e automação inteligente, para operaç�
 | **Diagnóstico operacional** | Sofisa | Apresentações executivas, dashboard cruzando voz e chat, matriz de responsabilidades e plano de gestão documental com RAG. |
 | **Business case de RPA** | Algar Telecom | Mapeamento, cronometria e business case em camadas (executivo, operacional e técnico) para o backoffice de contestação de fatura. |
 
-### NTT DATA — Programador Júnior → Analista Programador
+### NTT DATA — Programador Júnior → Analista Programador (pleno)
 *ago/2020 – jun/2025*
 
-Promovido a Analista Programador em 18 meses, no centro de automação de Uberlândia que atendia clientes da Europa e da América Latina.
+Entrei como Programador Júnior e fui promovido a Analista Programador, de nível pleno, em 18 meses, no centro de automação de Uberlândia que atendia clientes da Europa e da América Latina.
 
 | Projeto | Cliente | Meu papel |
 |---|---|---|
@@ -144,7 +144,6 @@ Promovido a Analista Programador em 18 meses, no centro de automação de Uberl�
 | **Automação do ciclo de testes** | Telefónica | Criação automática dos cadernos de teste e subida das evidências no HP ALM. |
 | **Primeira automação** | BrasilSeg | Criação de casos de teste no ServiceNow e, depois, criação e execução com geração de evidências. |
 | **Indicadores de testes** | Mapfre | Desenvolvimento no ETL do HP ALM para PostgreSQL em .NET, base dos relatórios de BI. |
-| **Bots de reporte** | Interno | Bots em Copilot Studio e Power Automate para extrair e reportar resultados pelo Teams. |
 
 ### 2011 – 2020 · Atendimento, suporte e operação
 
